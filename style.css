@@ -1,0 +1,33 @@
+.title{
+    margin-top: 1em;
+    margin-bottom: 1em;
+    text-align: center;
+    /* border: solid !important; */
+}
+th,td,tr{
+    width: 10em;
+    border: solid !important;
+
+}
+
+table{
+    border-collapse: collapse;
+    margin : 0.5em;
+    border-radius: 25% !important;
+}
+
+form{
+    border-collapse: collapse;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+    border: #ced4da;
+    width: max-content;
+    text-align: center;
+}
+.doneBtn{
+    border-radius: 15%;
+}
+
+body{
+    background-color: #e3f2fd !important;
+}

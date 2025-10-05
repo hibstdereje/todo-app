@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href = "style.css" rel = "stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">To Do's</span>
+        </div>
+    </nav>
+    <h1 class = "title">To Do List</h1>
+
+    <form id = "input">
+        <label>Number:<input type = "number" id = "num" name = "num" required></label><br>
+        <label>Task: <input type = "text" id = "task" name = "task" required></label><br>
+        <label>Due Date: <input type = "date" id = "due-date"name = "due-date" required></label><br>
+        <label>Status: 
+            <select id = "status" name = "status">
+                <option value = "inprogress">In progress</option>
+                <option value = "later">Later</option>
+            </select>
+        </label><br>
+        <button type = "submit" class = "submit-btn">submit</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Task</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        
+        </tbody>
+    </table>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script src = "index.js" charset="UTF-8"></script>
+</body>
+</html>
